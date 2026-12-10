@@ -1,0 +1,72 @@
+.banner {
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: #0b1b3a;
+}
+
+.banner-imagen {
+  height: 200px;
+  background: linear-gradient(180deg, #1a3f80, #2a6db0);
+  position: relative;
+  overflow: hidden;
+}
+
+.banner-imagen::after {
+  content: "";
+  position: absolute;
+  top: -40px;
+  right: -60px;
+  width: 280px;
+  height: 200px;
+  background-color: #47a8e5;
+  border-radius: 50%;
+}
+
+.banner-texto {
+  background-color: #102c4d;
+  color: var(--blanco);
+  padding: 20px 24px;
+}
+
+.banner-texto h2 {
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+}
+
+.banner-texto p {
+  font-size: 0.85rem;
+  margin-bottom: 14px;
+}
+
+.porque {
+  margin-top: 30px;
+}
+
+.porque h3 {
+  color: var(--azul-oscuro);
+  font-size: 1.1rem;
+  margin-bottom: 12px;
+}
+
+.porque-tarjetas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.tarjeta {
+  background-color: var(--blanco);
+  border-top: 3px solid var(--amarillo);
+  border-radius: 6px;
+  padding: 16px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.tarjeta h4 {
+  font-size: 0.95rem;
+  margin-bottom: 6px;
+}
+
+.tarjeta p {
+  font-size: 0.85rem;
+}
