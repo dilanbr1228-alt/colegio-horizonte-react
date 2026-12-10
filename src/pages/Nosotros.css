@@ -1,0 +1,77 @@
+.quienes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  align-items: center;
+}
+
+.quienes-imagen {
+  height: 200px;
+  border-radius: 8px;
+  background: linear-gradient(180deg, #2f7d57, #3f8f68);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 40px solid #0a4530;
+}
+
+.quienes-imagen::after {
+  content: "";
+  position: absolute;
+  top: -30px;
+  right: -30px;
+  width: 140px;
+  height: 120px;
+  background-color: #6fc795;
+  border-radius: 50%;
+}
+
+.quienes-imagen span {
+  position: relative;
+  z-index: 1;
+  color: var(--blanco);
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+.quienes-texto h2 {
+  color: var(--azul-oscuro);
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+}
+
+.quienes-texto p {
+  font-size: 0.9rem;
+}
+
+.mvv {
+  margin-top: 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.tarjeta-mvv {
+  background-color: var(--blanco);
+  border-radius: 6px;
+  padding: 16px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.tarjeta-mvv h3 {
+  color: var(--azul-medio);
+  font-size: 1rem;
+  margin-bottom: 6px;
+}
+
+.tarjeta-mvv p,
+.tarjeta-mvv li {
+  font-size: 0.85rem;
+}
+
+.tarjeta-mvv ul {
+  list-style: disc;
+  padding-left: 18px;
+}
